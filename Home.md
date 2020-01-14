@@ -1,4 +1,4 @@
-# Bem-Vindo a Wiki do Basic-ecommerce !
+# Welcome to Basic-ecommerce Wiki !
 
 > ### [Releases](https://github.com/Felipe-Assis/Basic-e-commerce/wiki/Releases)
 > _Release history._
